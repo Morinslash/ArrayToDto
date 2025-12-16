@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrayMapper", "ArrayMapper\ArrayMapper.csproj", "{08DFA7CE-42C5-417E-B142-891E0185F81B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrayMapperTests", "ArrayMapperTests\ArrayMapperTests.csproj", "{8AA74053-AF1D-41AC-A291-8B8D766128AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{08DFA7CE-42C5-417E-B142-891E0185F81B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08DFA7CE-42C5-417E-B142-891E0185F81B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08DFA7CE-42C5-417E-B142-891E0185F81B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08DFA7CE-42C5-417E-B142-891E0185F81B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8AA74053-AF1D-41AC-A291-8B8D766128AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AA74053-AF1D-41AC-A291-8B8D766128AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AA74053-AF1D-41AC-A291-8B8D766128AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AA74053-AF1D-41AC-A291-8B8D766128AE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
